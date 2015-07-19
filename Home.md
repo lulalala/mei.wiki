@@ -3,4 +3,4 @@
 [[Deployment]] - ways to deploy your own image board.
 
 List of live sites:
-- http://board.view.moe/test
+- http://2nee.org/test
