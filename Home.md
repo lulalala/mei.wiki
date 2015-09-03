@@ -6,4 +6,4 @@
 We welcome all kinds of contributions. However if you have some idea that you want to implement, I suggest writing an email or raise an issue first. This is because I may already have implementation plans, or there maybe some dependency between features. When designing something, it can often get very opinionated too. So it would be more efficient if all the pros/cons can be discussed first :)
 
 List of live sites:
-- http://2nee.org/test
+- http://board.lulalala.com/cat
