@@ -1,4 +1,5 @@
 * [[Goals]] - about the key longterm goals we want to achieve or keep.
+* [[Get it to run]] - see what need to be done to run this in your local machine.
 * [[Design decisions]] - list of design decisions made during the development.
 * [[Deployment]] - ways to deploy your own image board.
 
